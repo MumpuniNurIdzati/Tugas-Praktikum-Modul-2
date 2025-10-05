@@ -1,0 +1,3 @@
+Tidak error karena:
+// mhs1 diubah ke Map<String,String> → semua value jadi string.
+//mhs2 diubah ke Map<dynamic,String> → key bisa campuran, value string.
